@@ -1,5 +1,5 @@
 # Airflow image with the pipeline package and dbt installed, so DAG tasks run in-process.
-FROM apache/airflow:3.3.2-python3.14
+FROM apache/airflow:3.4.0-python3.14
 
 USER root
 WORKDIR /app
